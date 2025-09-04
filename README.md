@@ -1,3 +1,5 @@
 # SY485L
 Evolution of Cyber Exploitation - AY26
 Professor Dias
+# "This lab-based course explores the fundamental question: "Why is there so much exploitation of cyber systems today?". We will dive into the historical evolution of software and hardware exploitation, analyzing how systems designed for function over security became targets and were exploited by technical means. Students will gain a deep understanding of this history and its impact on modern technology. The course will include hands-on lab assignments, where Midshipmen will reverse engineer classic malware and explore past hardware and software exploits using Virtual Machines and open-source tools within a secure lab environment. Ultimately, this course is designed to help you learn from the past and think critically about how to exploit and defend future systems. The focus is on mastering the fundamentals of tools and techniques, embracing failure, and cultivating the perseverance and creativity necessary for a successful career in Naval and Marine Corps Fleet operations."
+# (Course Philosophy - https://courses.cyber.usna.edu/SY485L/calendar.php?load=home)
